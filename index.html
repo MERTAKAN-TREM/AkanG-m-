@@ -3,76 +3,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akan Gümüş</title>
+    <title>Akan Gümüş | Resmi Mağazalarımız</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
+        * {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            background-color: #e0f7fa;
         }
-        .container {
-            max-width: 100%;
-            margin: auto;
-            padding: 20px;
-            background: white;
-            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
-            border-radius: 10px;
-        }
-        h1 {
-            color: #00796b;
-            font-size: 26px;
-            margin-bottom: 10px;
-        }
-        .store-label {
-            font-size: 18px;
-            font-weight: bold;
-            margin-top: 10px;
-            color: #004d40;
-        }
-        .button {
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
-            width: 90%;
-            padding: 12px;
-            margin: 10px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #f4f7f6 0%, #e0ecea 100%);
+            color: #1f2933;
+        }
+        .card {
+            width: 100%;
+            max-width: 400px;
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 36px 24px 28px;
+            box-shadow: 0 12px 32px rgba(0, 77, 64, 0.08);
+            text-align: center;
+        }
+        .brand-badge {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: #00796b;
+            background: #e0f2f1;
+            padding: 5px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #004d40;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+        .subtitle {
+            font-size: 14px;
+            color: #616e7c;
+            margin-bottom: 26px;
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            padding: 12px 16px;
+            border-radius: 12px;
             text-decoration: none;
-            color: white;
-            background-color: #007BFF;
-            border-radius: 5px;
-            font-size: 16px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #1f2933;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            transition: all 0.2s ease;
         }
-        .button img {
-            width: 30px;
-            height: 30px;
-            margin-right: 10px;
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
         }
-        .button:hover {
-            background-color: #0056b3;
+        .btn img {
+            width: 28px;
+            height: 28px;
+            object-fit: contain;
+            border-radius: 6px;
+            margin-right: 14px;
+            flex-shrink: 0;
+        }
+        .btn span {
+            flex: 1;
+            text-align: left;
+        }
+        .btn::after {
+            content: "›";
+            font-size: 20px;
+            color: #9aa5b1;
+            font-weight: 400;
+        }
+        /* Mağazalara özel ince dokunuşlar */
+        .btn.trendyol:hover { border-color: #f27a1a; background: #fff8f3; }
+        .btn.hepsiburada:hover { border-color: #ff6000; background: #fff7f2; }
+        .btn.amazon:hover { border-color: #232f3e; background: #f4f6f8; }
+        .btn.instagram:hover { border-color: #e1306c; background: #fff5f8; }
+        .btn.whatsapp {
+            background: #ecfdf5;
+            border-color: #a7f3d0;
+            color: #065f46;
+        }
+        .btn.whatsapp:hover { border-color: #10b981; background: #d1fae5; }
+        .footer {
+            margin-top: 24px;
+            font-size: 12px;
+            color: #9aa5b1;
         }
     </style>
 </head>
 <body>
-    <div class="container">
+    <div class="card">
+        <div class="brand-badge">925 Ayar Gümüş</div>
         <h1>Akan Gümüş</h1>
-        <div class="store-label">Alışveriş Mağazalarımız</div>
-        <a href="https://www.trendyol.com/magaza/akan-gumus-m-184269?sst=0" class="button" target="_blank">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnD_nVsqKdaXJRe1VFvGaMBojyshLj_JjlQPpovRuTq2YkxyIFQ16Om4_kuG2lRqjZzME&usqp=CAU" alt="Trendyol">Trendyol 
-        </a>
-        <a href="https://www.hepsiburada.com/magaza/akan-gumus" class="button" target="_blank">
-            <img src="https://images.hepsiburada.net/assets/marketplace/e750130c-d0ff-469f-8767-66a63af8ea0c-16442.png" alt="Hepsiburada">Hepsiburada 
-        </a>
-        <a href="https://www.amazon.com.tr/s?me=A3FP45HKSBROUO&marketplaceID=A33AVAJ2PDY3EV" class="button" target="_blank">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">Amazon 
-        </a>
-        <a href="https://www.instagram.com/bigakan?igsh=MW16aTFtdzZxZHprNg==" class="button" target="_blank">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">Instagram 
-        </a>
-        <a href="https://wa.me/905523906410" class="button" target="_blank">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">WhatsApp
-        </a>
+        <p class="subtitle">Resmi Alışveriş Mağazalarımız ve İletişim</p>
+
+        <div class="links">
+            <a href="https://www.trendyol.com/magaza/akan-gumus-m-184269" class="btn trendyol" target="_blank" rel="noopener noreferrer">
+                <img src="trendyol.png" alt="Trendyol">
+                <span>Trendyol Mağazamız</span>
+            </a>
+
+            <a href="https://www.hepsiburada.com/magaza/akan-gumus" class="btn hepsiburada" target="_blank" rel="noopener noreferrer">
+                <img src="hepsiburada.png" alt="Hepsiburada">
+                <span>Hepsiburada Mağazamız</span>
+            </a>
+
+            <a href="https://www.amazon.com.tr/s?me=A3FP45HKSBROUO&marketplaceID=A33AVAJ2PDY3EV" class="btn amazon" target="_blank" rel="noopener noreferrer">
+                <img src="amazon.png" alt="Amazon">
+                <span>Amazon Mağazamız</span>
+            </a>
+
+            <a href="https://www.instagram.com/bigakan" class="btn instagram" target="_blank" rel="noopener noreferrer">
+                <img src="instagram.png" alt="Instagram">
+                <span>Instagram</span>
+            </a>
+
+            <a href="https://wa.me/905523906410" class="btn whatsapp" target="_blank" rel="noopener noreferrer">
+                <img src="whatsapp.png" alt="WhatsApp">
+                <span>WhatsApp İletişim</span>
+            </a>
+        </div>
+
+        <div class="footer">Güvenli Alışveriş &bull; Tüm hakları saklıdır</div>
     </div>
 </body>
 </html>
